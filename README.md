@@ -13,7 +13,7 @@ Estou focado em evoluir minhas habilidades na prática, criando projetos e apren
 
 ## 🚀 Tecnologias & Estudos
 - 💻 Lógica de programação  
-- 🌐 HTML, CSS e JavaScript  
+- 🌐 Python, HTML e JavaScript  
 - 🗄️ Banco de dados (básico)  
 - ⚙️ Git e GitHub  
 - 🤖 Inteligência Artificial (em aprendizado)  
